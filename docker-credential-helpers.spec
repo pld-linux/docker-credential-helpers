@@ -3,12 +3,12 @@
 #
 Summary:	Native credentials store for Docker
 Name:		docker-credential-helpers
-Version:	0.9.7
+Version:	0.9.13
 Release:	1
 License:	MIT
 Group:		Applications
 Source0:	https://github.com/docker/docker-credential-helpers/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	93a145569cc6a81eda7d84c2ba00f002
+# Source0-md5:	0217fde995ada6b795deaf24e394b6af
 URL:		https://github.com/docker/docker-credential-helpers
 BuildRequires:	golang >= 1.21
 BuildRequires:	libsecret-devel
